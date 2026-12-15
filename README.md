@@ -42,6 +42,6 @@
 </p>
 
 ### 📫 Find me
-📍 Monterrey, MX · 🔗 *add your links here (LinkedIn, Instagram, YouTube)*
+📍 Monterrey, MX · 🔗 *https://www.instagram.com/dipower72/?hl=es-la*
 
 <p align="center"><i>"Sometimes you gotta run before you can walk." — Tony Stark</i></p>
